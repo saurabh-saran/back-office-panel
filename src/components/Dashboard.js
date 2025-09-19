@@ -3,6 +3,7 @@ import UsersTable from "./UsersTable";
 import TaskListsTable from "./TaskListsTable";
 import TasksTable from "./TasksTable";
 import "./Dashboard.css";
+// import { db } from "../firebase";
 
 function Dashboard() {
   const [activeTab, setActiveTab] = useState("users");
@@ -40,7 +41,6 @@ function Dashboard() {
           Logout
         </button>
       </div>
-
       <div className="main-content">
         <h1>Back Office Panel</h1>
         {activeTab === "users" && <UsersTable />}
